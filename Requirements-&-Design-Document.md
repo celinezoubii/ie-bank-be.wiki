@@ -28,36 +28,22 @@ Its important that the system integrates monitoring services (Azure Application)
 
 ### Assumptions
 
-<!-- TODO: Provide a list of assumptions that are made in the design of the software.
+* Availability of hardware & software platform: The infrastructure will be hosted in a cloud environment  (Microsoft Azure) with resources (CPU, memory, and storage) to make sure the system can handle the expected user load. 
+* Availability of workers: It is assumed that a team of developers, testers, and DevOps engineers will be available to complete and test the system by the deadlines. 
+* Availability of equipment: Development and testing operations will be done using already existing cloud services and suitable environments. 
+* Country field data: It is assumed that the country names list valid for account creation is standardized and previously provided by a predefined list 
+* Third-party integration: Assumes that Azure Application Insights will operate smoothly and will be integrated with no compatibility issues.
 
-Assumptions are statements about future situations, beyond the control of the project, 
-whose outcome influence the success of a project. Identify basic assumptions upon which 
-the specific software requirements depend such that if the assumptions change, the 
-requirements also change.
+### Contraints
 
-Assumptions include:  
-- Availability of a hardware / software platform  
-- Developments in technology  
-- Availability of personnel 
-- Availability of specific equipment
- -->
+* Standards: there are certain safety standards that the system must abide with. Data encryption is essential for sensitive user information as well as following certain authentication protocols. 
+* Schedule: The system needs to be completed and deployed in the UAT environment within 3-4 months.
+* Budget: Development should be done using open-source tools as much as possible. The use of Azure Insights helps stay within the budget limits of deployments. 
+* Preferred Software Programming Language(s): JavaScript (Node.js) will be used for the back-end and HTML/CSS/JavaScript will be used for coding the front-end of the system.
+* Required Development Tools: GitHub flow will be implemented because the branch-based workflow will be used as a strategy. When it comes to monitoring and hosting the application, azure must be used. 
+* Security Requirements: All user data must be encrypted using HTTPS, its important that the system must comply with general data protection regulations.
+* Policy and Regulation: The system must adhere with general local and international banking regulations and data privacy laws. this is because the system is dealing with sensitive client data and privacy is very important.
 
-### Constraints
-
-<!-- TODO: Provide a list of constraints that are imposed on the design of the software.
-
-Constraints are conditions outside the control of the project that limit the design 
-alternatives. Describe any high level items that limit the developer's options for designing 
-the software such as: 
-- Standards (including hardware and software) Imposed on the Solution  
-- Schedule  
-- Budget  
-- Preferred Software Programming Language(s)  
-- Required Development Tools  
-- Handling of Security Requirements (if any)  
-- Potential Risks 
-- Policy and Regulation
- -->
 
 ## Software Requirements
 ### Functional requirements
