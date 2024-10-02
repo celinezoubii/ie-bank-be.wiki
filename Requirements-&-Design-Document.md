@@ -1,7 +1,17 @@
 ## Introduction
 
 ### General System Description
-![image](https://github.com/user-attachments/assets/2a9c0799-838d-4dc4-962a-386a8084026c)
+The IE Bank Corb web application is an online platform where users are able to manage their bank accounts. An addition functionality has been added to the system where the users are now able to add a country field every time they create a new bank account. The reason behind this update is to improve account management and expand the range of information collected during the account creation process.
+
+The new functionality includes:
+•	Displaying a home page when a user accesses the root URL.
+•	Allowing users to add a new "country" field while creating a bank account.
+
+The project will address technical debt by:
+•	Writing unit and functional tests for the backend API.
+•	Implementing GitHub flow as the branch-based workflow strategy.
+•	Monitoring the application using Azure Application Insights.
+•	Deploying a User Acceptance Testing (UAT) environment.
 
 
 ### System Context
