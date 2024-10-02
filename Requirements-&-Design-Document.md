@@ -4,20 +4,27 @@
 The IE Bank Corb web application is an online platform where users are able to manage their bank accounts. An addition functionality has been added to the system where the users are now able to add a country field every time they create a new bank account. The reason behind this update is to improve account management and expand the range of information collected during the account creation process.
 
 The new functionality includes:
-•	Displaying a home page when a user accesses the root URL.
-•	Allowing users to add a new "country" field while creating a bank account.
+* Displaying a home page when a user accesses the root URL.
+* Allowing users to add a new "country" field while creating a bank account.
 
-The project will address technical debt by:
-•	Writing unit and functional tests for the backend API.
-•	Implementing GitHub flow as the branch-based workflow strategy.
-•	Monitoring the application using Azure Application Insights.
-•	Deploying a User Acceptance Testing (UAT) environment.
+The primary objectives of this project are:
+* To enhance account management functionality by adding a "country" field.
+* To improve the test coverage of the backend API by writing unit and functional tests.
+* To introduce monitoring capabilities through Azure Application Insights.
+* To establish a UAT environment for pre-production testing.
 
 
 ### System Context
 
-<!-- TODO: Describe the context where this software product will run. Does it require other software? Expected number of users? Any other context relevant for the document
- -->
+The IE bank account management system is basically a web-based application, it will run a client-server architecture, the system will consist of a front-end interface (website) and a back-end API that will connect to a PostgreSQL data base where the user’s data will be managed. 
+
+The users can access the system in order to view their bank account details and the expected amount of users when the system is launched would be around 1000 concurrent users. The system should be ready and scalable enough to support growth over the next couple of years. 
+
+Relevant software components:
+* Front-end: HTML, CSS, JavaScript
+* Back-end: Node.js or a similar server-side technology
+* Database: PostgreSQL for storing user data 
+Its important that the system integrates monitoring services (Azure Application) in order to track the system’s performance and error handling. 
 
 ### Assumptions
 
