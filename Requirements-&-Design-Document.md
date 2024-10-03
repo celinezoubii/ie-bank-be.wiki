@@ -80,45 +80,34 @@ Its important that the system integrates monitoring services (Azure Application)
 
 #### Availability and reliability
 
-<!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
-
-Reference links:
-- Service Level Agreements (SLA) for Azure Services: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1
-- Product availability: https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/
-- Azure reliability documentation: https://learn.microsoft.com/en-us/azure/reliability/overview
-- Reliability guides by service: https://learn.microsoft.com/en-us/azure/reliability/overview-reliability-guidance
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
-
--->
+1. On Going System Availability: It is important that the system is operating at all times with a guaranteed uptime of 99.9% to make sure that the users can access their accounts all the time. 
+1. Scheduled Maintenance: The system should be upgraded frequently, and so it’s important to run maintenance for example, between 2:00 AM and 4:00 AM) to minimize disruption for users. 
+1. Redundancy: Important components need to be replicated in case of any failures, this ensures high availability in case of any malfunctions.
+1. Automatic Backup Servers: In case of any server malfunctions the system should automatically recover the backup servers to ensure that the user’s experience is not affected, this is guaranteed when working with Azure as part of the third-party integration.
+1. Error Detection: The system needs to make sure that it can detect any errors in the system and make sure it can recover from them without any major disruptions.
 
 #### Recoverability
 
-<!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
-
-Reference links:
-- Disaster recovery overview: https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
--->
+1. Recovery Time Objective (RTO): the system should recover the services within 30 minutes max of a failure and to make sure that the downtime and damage is minimal. 
+1. Recovery Point Objective (RPO): data backup should be very frequent to ensure that no data is lost due to failure, in the event of a failure, the system should recover with no more than 5 minutes of data loss. 
+1. Automated Backup System: The system must perform backups automatically of important data every 15 minutes and store them in a secure. Recovery Testing: the systems response to recovery needs to me frequently tested to make sure its running smoothly. 
+1. Failover: The system should have recovery sites in different geographical locations to ensure data integrity in case of failures.
 
 #### Business Continuity
 
-<!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
-
-Reference links:
-- Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
--->
+1. Service Identification: The system must prioritize critical banking services (e.g., account access, transactions) that must remain operational during a failure. 
+1. Business Continuity Plan (BCP) Testing: A full continuity plan must be tested regularly (twice a year) to ensure the system can continue functioning during any major malfunction 
+1. Remote Access: If a major failure occurs, keys are requested by managers to ensure secure access to perform recovery without physical presence. 
+1. Communication: Communication needs to be done between employees and users where the system can notify both parties in case of failure.
+1. Third-Party Management: It’s important to ensure than any third party services used for cloud hosting and deployment have their own business continuity plans to make sure there is no risk from external failures.
 
 #### Cost management
 
-<!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
-
-Reference links:
-- Gets started: Manage cloud costs: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/get-started/manage-costs
-- Azure App Service: https://azure.microsoft.com/en-us/pricing/details/app-service/linux
-- PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
--->
+1. Monitoring the Budget: Its essential that the system monitors the overall project and the different business expenses to make sure the predefined budget is under control.
+1. Cost predictions: The system bust be able to predict future expenses based on current trends and work on adjusting the budget based on future predictions. 
+1. Optimizing Cloud services: The system should automatically scale features in order to minimize the cloud costs. 
+1. Up-to-Date Cost Reports: detailed cost reports must be generated regularly regarding different components of the system to make sure the budget is met and everything cost-wise is controllable. Such as software licenses and cloud infrastructure/environments. 
+1. Smart Cost Allocation: The system must allocate specific costs to specific projects, departments, or teams, making sure that the costs are tracked and expenses are measured across the different projects and departments.
 
 #### System maintenance and support
 
