@@ -47,16 +47,16 @@ Its important that the system integrates monitoring services (Azure Application)
 
 ## Software Requirements
 ### Functional requirements
-**1. User Registration:** Simple page where users can create a new account by providing specific personal details (name, email, phone number) and uploading valid identity documents. 
-**2. Login and Authentication:** Users should be able to log in to their account using their email and password. The system will support multi-factor authentication (MFA) to ensure extra safety. 
-3. Password Reset: Users can reset their password by receiving a password reset link directly through email. 
-4. Account Management: Users must be able to view different elements in their accounts such as viewing current balances, transaction history, and account settings. 
-5. Deposit Funds: Users must be able to deposit funds into their already existing accounts or new account using linked credit/debit cards or bank transfers. 
-6. Withdraw Funds: Users must be able to withdraw funds from their account to a linked bank account. 
-7. Transfer Funds: Users should be able to transfer money between their different accounts and transfer to other accounts. 
-8. Bill Payments: Users must be able to pay utility bills and other services from their accounts. 
-9. Transaction History: users should be able to view a details history of all of their transactions and filter them by date and time.
-10. Notifications: Users must receive notifications for certain actions such as log ins, recent transactions, offers and any update to their account. 
+1. User Registration: Simple page where users can create a new account by providing specific personal details (name, email, phone number) and uploading valid identity documents. 
+1. Login and Authentication:** Users should be able to log in to their account using their email and password. The system will support multi-factor authentication (MFA) to ensure extra safety. 
+1. Password Reset: Users can reset their password by receiving a password reset link directly through email. 
+1. Account Management: Users must be able to view different elements in their accounts such as viewing current balances, transaction history, and account settings. 
+1. Deposit Funds: Users must be able to deposit funds into their already existing accounts or new account using linked credit/debit cards or bank transfers. 
+1. Withdraw Funds: Users must be able to withdraw funds from their account to a linked bank account. 
+1. Transfer Funds: Users should be able to transfer money between their different accounts and transfer to other accounts. 
+1. Bill Payments: Users must be able to pay utility bills and other services from their accounts. 
+1. Transaction History: users should be able to view a details history of all of their transactions and filter them by date and time.
+1. Notifications: Users must receive notifications for certain actions such as log ins, recent transactions, offers and any update to their account. 
 1. Account Locking: the account should automatically lock after five failed login attempts, the user can unlock via a security link with verification steps. 
 1. Generate Bank Statements: Users must have the option to download a pdf of of their bank statements. 
 1. Invalid Country Error: the system should recognize when an invalid country has been selected and show an error image. 
