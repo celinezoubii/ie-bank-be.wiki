@@ -70,12 +70,13 @@ Its important that the system integrates monitoring services (Azure Application)
 
 #### Security
 
-<!-- TODO: describe 5 non functional requirements for application system security controls applied for each environment;
+1. Data Encryption: User sensitive data is encrypted such as personal information and account numbers using transport layer security.
 
-Reference links:
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
--->
+1. Authentication Mechanisms: Strong passwords and multi-factor authentication for administrative reasons and to ensure security of users. 
+
+1. Audit Logging: All user actions related to financial transactions or administrative activities must be logged. Logs should be immutable and stored securely for auditing and compliance purposes. 
+
+1. Session Management: User sessions must be handles securely where if an inactive session would require the users to re-log in.
 
 #### Availability and reliability
 
