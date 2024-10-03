@@ -47,15 +47,24 @@ Its important that the system integrates monitoring services (Azure Application)
 
 ## Software Requirements
 ### Functional requirements
-
-<!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
-- Describe engineering algorithms and business rules to be used in general terms  
-- Describe sources of inputs (manual data entry, read files, etc.) 
-- Describe the range of validity of input and validation  
-- Describe any processing requirements: such as validity checks, sequence of operations, error handling, or responses to abnormal situations and degraded operations  
-- Describe the outputs required: such as report formats, plotting, etc. 
-- Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
--->
+**1. User Registration:** Simple page where users can create a new account by providing specific personal details (name, email, phone number) and uploading valid identity documents. 
+**2. Login and Authentication:** Users should be able to log in to their account using their email and password. The system will support multi-factor authentication (MFA) to ensure extra safety. 
+3. Password Reset: Users can reset their password by receiving a password reset link directly through email. 
+4. Account Management: Users must be able to view different elements in their accounts such as viewing current balances, transaction history, and account settings. 
+5. Deposit Funds: Users must be able to deposit funds into their already existing accounts or new account using linked credit/debit cards or bank transfers. 
+6. Withdraw Funds: Users must be able to withdraw funds from their account to a linked bank account. 
+7. Transfer Funds: Users should be able to transfer money between their different accounts and transfer to other accounts. 
+8. Bill Payments: Users must be able to pay utility bills and other services from their accounts. 
+9. Transaction History: users should be able to view a details history of all of their transactions and filter them by date and time.
+10. Notifications: Users must receive notifications for certain actions such as log ins, recent transactions, offers and any update to their account. 
+1. Account Locking: the account should automatically lock after five failed login attempts, the user can unlock via a security link with verification steps. 
+1. Generate Bank Statements: Users must have the option to download a pdf of of their bank statements. 
+1. Invalid Country Error: the system should recognize when an invalid country has been selected and show an error image. 
+1. Edit Country Field: Users should be able to edit the country field for accounts created before the update. 
+1. Drop Down-List of Countries: The system should provide a drop down list of countries to make it easier for the users to select the country of their choice. 
+1. Search Bar: There should be search bar for the drop-down list of the country choice to make searing for a country possible for the users. 
+1. Edit Personal Information: Users should be able to edit their personal information. 
+1. Account Balance: Users should be able to view the account balance in a clear way.
 
 ### Non-functional requirements
 
