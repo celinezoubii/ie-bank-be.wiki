@@ -111,16 +111,11 @@ Its important that the system integrates monitoring services (Azure Application)
 
 #### System maintenance and support
 
-<!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
-
-Reference links:
-- Azure Monitor overview: https://learn.microsoft.com/en-us/azure/azure-monitor/overview
-- Azure Application Insights overview: https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview
-- Overview of Log Analytics in Azure Monitor: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview
-- Apply design principles and advanced operations: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/design-principles
-- Workload operations in cloud management: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/considerations/workload
-
--->
+1. Automated Monitoring and Alerts: The use of Azure Monitor and Application Insights is important to provide real-time monitoring of performance, availability, and error logs. 
+1. Scheduled Maintenance Windows: Regular updates need to be done on parts of the system without impacting user access, that is done through maintenance windows. It’s important to make sure that the updates are communicated to the users beforehand. 
+1. Tracking and Resolution: It is important that users are able to report issues, and so, the system must be able to categorize the issues sent by users and resolve them in a timely manner. 
+1. Data Backup: The recovery time objective (RTO) should take 1 hour maximum. The recovery point objective (RPO) should ensure minimal data loss (no more than 15 minutes of transactional data). 
+1. Scalable Support Team: The system must ensure that support is available 24/7 to address user issues, with the ability to scale the support team during high-usage periods.
 
 ## Software modelling
 
