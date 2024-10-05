@@ -208,10 +208,13 @@ Reference links:
 ### Entity relationship diagram
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
+<img width="907" alt="Screenshot 2024-10-05 at 4 22 20 PM" src="https://github.com/user-attachments/assets/f52c4f4a-d019-4155-8fc4-8e497e9e8e0e">
 
 ### Data flow diagram
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+
+
 
 ## Design
 
