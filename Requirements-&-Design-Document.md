@@ -120,6 +120,70 @@ Its important that the system integrates monitoring services (Azure Application)
 ## Software modelling
 
 ### Use Case and Sequential model
+**USE CASE 1: USER REGISTRATION**
+
+Summary : A new user creates an account by entering personal details and a password.
+
+Basic Flow:
+1. User begins registration.
+1. System asks for personal information and password.
+1. User submits information.
+1. System validates the user’s details.
+1. System saves the user’s account information.
+1. The system creates a log in page and welcomes the user.
+
+Alternative: The user name already exists, where the system will ask the user to enter another username.
+
+Preconditions: None.
+
+Postconditions: The user account is created and the user can successfully log in.
+
+Business Rules: Access level depends on the user's location and the status of their account.
+
+**SEQUENCE DIAGRAM**
+
+**USE CASE 2: CREATE BANK ACCOUNT**
+
+Summary : The user creates a bank account by submitting the required information.
+
+Basic Flow:
+1. User selects "Create new account".
+1. System asks specific account information: Account name, type, number, country ...
+1. User submits information.
+1. System validates the user’s details.
+1. System stores the account details and creates the account. 
+
+Alternative: The user submitted invalid account details, the system will ask the user to resubmit the form again.
+
+Preconditions: User must be logged in.
+
+Postconditions: A new account is created and the user can use it successfully.
+
+Business Rules: Account type and country inputted must be valid.
+
+**SEQUENCE DIAGRAM**
+
+**USE CASE 3: ADDITION OF COUNTRY INTO AN ALEADY EXISTING ACCOUNT**
+
+Summary : The user adds the country option into an already existing account. 
+
+Basic Flow:
+1. User selects an existing account.
+1. Users edit the country field.
+1. System validates the country.
+1. System updates the account information.
+
+Alternative: The user submitted invalid country, the system asks the user to submit a valid country.
+
+Preconditions: User must be logged in.
+
+Postconditions: Account information is updated with country field.
+
+Business Rules: The country must be within the bank's supported region. 
+
+**SEQUENCE DIAGRAM**
+
+
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
