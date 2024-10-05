@@ -142,7 +142,8 @@ Business Rules: Access level depends on the user's location and the status of th
 
 **SEQUENCE DIAGRAM**
 
-![use case 1](https://github.com/user-attachments/assets/8ff856ef-b969-482a-9eec-2638f9e24f4f)
+<img width="779" alt="Screenshot 2024-10-05 at 4 31 43 PM" src="https://github.com/user-attachments/assets/4c138029-37b3-438f-924c-703aa2212f50">
+
 
 **USE CASE 2: CREATE BANK ACCOUNT**
 
@@ -165,7 +166,7 @@ Business Rules: Account type and country inputted must be valid.
 
 **SEQUENCE DIAGRAM**
 
-![use case 2](https://github.com/user-attachments/assets/65b4b2d8-deb2-441a-a959-54c864025db4)
+<img width="464" alt="Screenshot 2024-10-05 at 4 41 03 PM" src="https://github.com/user-attachments/assets/082774cc-5451-4cc9-b010-cb419a1f00cd">
 
 **USE CASE 3: ADDITION OF COUNTRY INTO AN ALEADY EXISTING ACCOUNT**
 
@@ -204,6 +205,7 @@ Reference links:
 - Visual paradigm: https://online.visual-paradigm.com/app/diagrams/
 
 -->
+
 
 ### Entity relationship diagram
 
