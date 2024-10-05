@@ -135,8 +135,6 @@ Basic Flow:
 Alternative: The user name already exists, where the system will ask the user to enter another username.
 
 Preconditions: None.
-![use case 1](https://github.com/user-attachments/assets/8ff856ef-b969-482a-9eec-2638f9e24f4f)
-
 
 Postconditions: The user account is created and the user can successfully log in.
 
@@ -144,6 +142,7 @@ Business Rules: Access level depends on the user's location and the status of th
 
 **SEQUENCE DIAGRAM**
 
+![use case 1](https://github.com/user-attachments/assets/8ff856ef-b969-482a-9eec-2638f9e24f4f)
 
 **USE CASE 2: CREATE BANK ACCOUNT**
 
@@ -166,6 +165,8 @@ Business Rules: Account type and country inputted must be valid.
 
 **SEQUENCE DIAGRAM**
 
+![use case 2](https://github.com/user-attachments/assets/65b4b2d8-deb2-441a-a959-54c864025db4)
+
 **USE CASE 3: ADDITION OF COUNTRY INTO AN ALEADY EXISTING ACCOUNT**
 
 Summary : The user adds the country option into an already existing account. 
@@ -185,8 +186,7 @@ Postconditions: Account information is updated with country field.
 Business Rules: The country must be within the bank's supported region. 
 
 **SEQUENCE DIAGRAM**
-
-
+![use case 3](https://github.com/user-attachments/assets/d1981373-d8ff-49e0-a592-b9a0ae977680)
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
