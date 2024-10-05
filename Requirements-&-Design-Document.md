@@ -135,12 +135,15 @@ Basic Flow:
 Alternative: The user name already exists, where the system will ask the user to enter another username.
 
 Preconditions: None.
+![use case 1](https://github.com/user-attachments/assets/8ff856ef-b969-482a-9eec-2638f9e24f4f)
+
 
 Postconditions: The user account is created and the user can successfully log in.
 
 Business Rules: Access level depends on the user's location and the status of their account.
 
 **SEQUENCE DIAGRAM**
+
 
 **USE CASE 2: CREATE BANK ACCOUNT**
 
